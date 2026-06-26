@@ -1,0 +1,15 @@
+{
+  "nome": "Parafuso",
+  "descricao": "Parafuso de aço",
+  "quantidade": 100,
+  "preco": 2.50
+}
+[
+  {
+    "id": 1,
+    "nome": "Parafuso",
+    "descricao": "Parafuso de aço",
+    "quantidade": 100,
+    "preco": 2.5
+  }
+]
