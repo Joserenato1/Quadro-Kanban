@@ -2,10 +2,10 @@ const { Pool } = require("pg");
 
 const db = new Pool({
     user: "postgres",
-    password: "SUA_SENHA",
+    password: "senai",
     host: "localhost",
     port: 5432,
-    database: "NOME_DO_SEU_BANCO"
+    database: "Projeto industria"
 });
 
 module.exports = db;
