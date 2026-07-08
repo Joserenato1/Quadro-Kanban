@@ -1,1 +1,33 @@
-http://localhost:3000/produtos
+### RF01 - Cadastrar Produto
+POST http://localhost:3000/produtos
+Content-Type: application/json
+
+{
+  "nome": "Parafuso",
+  "descricao": "Parafuso de aço",
+  "quantidade": 100,
+  "preco": 2.50
+}
+
+###
+
+### RF02 - Listar Produtos
+GET http://localhost:3000/produtos
+
+###
+
+### RF03 - Atualizar Produto
+PUT http://localhost:3000/produtos/0
+Content-Type: application/json
+
+{
+  "nome": "Parafuso Atualizado",
+  "descricao": "Parafuso reforçado",
+  "quantidade": 150,
+  "preco": 3.20
+}
+
+###
+
+### RF04 - Excluir Produto
+DELETE http://localhost:3000/produtos/0
