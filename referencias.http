@@ -30,4 +30,4 @@ Content-Type: application/json
 ###
 
 ### RF04 - Excluir Produto
-DELETE http://localhost:3000/produtos/0
+DELETE http://localhost:3000/produtos/0 
