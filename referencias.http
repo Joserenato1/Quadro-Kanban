@@ -29,3 +29,6 @@ Content-Type: application/json
 
 ### RF04 - Excluir Equipamento
 DELETE http://localhost:3000/equipamentos/1
+
+### RF05 - Buscar Equipamento por ID
+GET http://localhost:3000/equipamentos/1

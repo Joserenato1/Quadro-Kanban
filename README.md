@@ -1,0 +1,1 @@
+O projeto consiste em uma API para gerenciamento de equipamentos industriais e controle de manutenções. O sistema permite cadastrar, consultar, atualizar e excluir equipamentos, além de registrar e acompanhar as manutenções realizadas, utilizando Node.js, Express e PostgreSQL para o armazenamento dos dados.
